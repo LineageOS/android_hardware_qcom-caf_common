@@ -1,0 +1,5 @@
+service vendor.broadcastradio-qti /vendor/bin/hw/android.hardware.broadcastradio-service.qti
+    interface aidl android.hardware.broadcastradio.IBroadcastRadio/amfm
+    class hal
+    user system
+    group system audio
