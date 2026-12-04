@@ -1,0 +1,35 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "android.hardware.broadcastradio-service.qti",
+    relative_install_path: "hw",
+    init_rc: ["android.hardware.broadcastradio-service.qti.rc"],
+    vintf_fragments: ["android.hardware.broadcastradio-service.qti.xml"],
+    vendor: true,
+    defaults: [
+        "latest_android_hardware_broadcastradio_ndk_static",
+    ],
+    srcs: [
+        "BroadcastRadio.cpp",
+        "FmRadio.cpp",
+        "main.cpp",
+    ],
+    static_libs: [
+        "android.hardware.broadcastradio@common-utils-aidl-lib-latest",
+    ],
+    include_dirs: ["vendor/qcom/opensource/commonsys/fm/helium"],
+    shared_libs: [
+        "fm_helium",
+        "libbase",
+        "libbinder_ndk",
+        "liblog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}
