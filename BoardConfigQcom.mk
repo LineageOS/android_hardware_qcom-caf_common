@@ -94,6 +94,10 @@ ifeq ($(AUDIO_FEATURE_ENABLED_EXTENDED_COMPRESS_FORMAT),true)
     $(call soong_config_set,qtiaudio,feature_extended_compress_format,true)
 endif
 
+ifeq ($(TARGET_LOOP_COMPRESS_READ),true)
+    $(call soong_config_set,qtiaudio,target_loop_compress_read,true)
+endif
+
 ifeq ($(AUDIO_FEATURE_ENABLED_GEF_SUPPORT),true)
     $(call soong_config_set,qtiaudio,feature_gef_support,true)
 endif
