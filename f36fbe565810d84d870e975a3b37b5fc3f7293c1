@@ -16,6 +16,24 @@
       "message": "Just enable for all LEGACY_UM_PLATFORMS, no need for a new flag if all pre-5.10 hals are affected",
       "revId": "f36fbe565810d84d870e975a3b37b5fc3f7293c1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "886cbad6_784acc64",
+        "filename": "BoardConfigQcom.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 36084
+      },
+      "writtenOn": "2026-12-07T17:09:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "431e6156_41cea18c",
+      "revId": "f36fbe565810d84d870e975a3b37b5fc3f7293c1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
