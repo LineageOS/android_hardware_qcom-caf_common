@@ -34,6 +34,24 @@
       "parentUuid": "c3467b98_d5748ab1",
       "revId": "36e4f2230e8f307df77fac6fe018f9941d177af1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "00634ae8_470c561d",
+        "filename": "qcom_defs.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 33800
+      },
+      "writtenOn": "2026-12-16T22:05:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5ede4fe_5e0384ed",
+      "revId": "36e4f2230e8f307df77fac6fe018f9941d177af1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
