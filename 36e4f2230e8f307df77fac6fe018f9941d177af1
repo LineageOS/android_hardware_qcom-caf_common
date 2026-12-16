@@ -16,6 +16,24 @@
       "message": "Is it me or parrot should be reverted back? parrot is supposed to be here, it is included in 6_6_FAMILY  on 24th line",
       "revId": "36e4f2230e8f307df77fac6fe018f9941d177af1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a5ede4fe_5e0384ed",
+        "filename": "qcom_defs.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 33800
+      },
+      "writtenOn": "2026-12-16T22:04:13Z",
+      "side": 1,
+      "message": "oops. my bad, it was a my random local stuff",
+      "parentUuid": "c3467b98_d5748ab1",
+      "revId": "36e4f2230e8f307df77fac6fe018f9941d177af1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
