@@ -403,7 +403,11 @@ else ifneq ($(filter $(UM_6_6_FAMILY),$(TARGET_BOARD_PLATFORM)),)
         QCOM_HARDWARE_VARIANT := sm8750
     endif
 else ifneq ($(filter $(UM_6_12_FAMILY),$(TARGET_BOARD_PLATFORM)),)
-    QCOM_HARDWARE_VARIANT := sm8850
+    ifneq ($(filter lahaina holi,$(TARGET_BOARD_PLATFORM)),)
+       	QCOM_HARDWARE_VARIANT := sm8350-6.12
+    else
+        QCOM_HARDWARE_VARIANT := sm8850
+    endif
 else
     QCOM_HARDWARE_VARIANT := $(TARGET_BOARD_PLATFORM)
 endif
