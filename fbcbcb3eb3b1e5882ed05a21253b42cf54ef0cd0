@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c2d4837_779c66e7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38217
+      },
+      "writtenOn": "2026-12-19T13:43:33Z",
+      "side": 1,
+      "message": "Reference: https://github.com/LineageOS/android/commit/03f74b1ba6c1949b2726daa5f3872b4314fa8fb5",
+      "revId": "fbcbcb3eb3b1e5882ed05a21253b42cf54ef0cd0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
